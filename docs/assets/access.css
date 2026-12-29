@@ -1,0 +1,7 @@
+/* Keyboard, print and no-JavaScript help. */
+.skip-link{position:fixed;left:16px;top:-80px;z-index:9999;background:#0071e3;color:#fff;padding:13px 22px;border-radius:0 0 14px 14px;font:600 16px/1.2 -apple-system,BlinkMacSystemFont,"SF Pro Text","Helvetica Neue",Helvetica,Arial,sans-serif;text-decoration:none;box-shadow:0 4px 18px rgba(0,0,0,.16)}
+.skip-link:focus{top:0}
+:where(a,button,input,select,textarea,summary,[tabindex]):focus-visible{outline:3px solid #0071e3;outline-offset:3px}
+main:focus,section:focus{outline:none}
+.needs-js{margin:0;padding:14px 24px;background:rgba(29,29,31,.92);color:#f5f5f7;font:600 16px/1.4 -apple-system,BlinkMacSystemFont,"SF Pro Text","Helvetica Neue",Helvetica,Arial,sans-serif;text-align:center;backdrop-filter:saturate(180%) blur(20px);-webkit-backdrop-filter:saturate(180%) blur(20px)}
+@media print{.topnav,.skip-link,canvas{display:none!important}body{background:#fff;color:#000}section{break-inside:avoid}}
